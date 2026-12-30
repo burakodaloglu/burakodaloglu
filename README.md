@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:1e3a8a&height=160&section=header&text=Burak%20Kodaloglu&fontColor=ffffff&fontSize=42&fontAlignY=42&desc=Mobile%20Application%20Developer%20%C2%B7%20iOS%20%26%20Android&descSize=17&descAlignY=68" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
+  <img src="./assets/banner.svg" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
 </p>
  
 <p align="center">
@@ -19,14 +19,12 @@ Mobile developer based in Istanbul, building applications for **IoT, smart home,
  
 ## Tech Stack
  
-**Languages**<br/>
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=swift,kotlin,java,dart,flutter,react,js,html,css&perline=9" alt="Swift, Kotlin, Java, Dart, Flutter, React, JavaScript, HTML, CSS"/>
+</p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=apple,androidstudio,vscode,firebase,git,github,gitlab,bitbucket,postman&perline=9" alt="Apple, Android Studio, VS Code, Firebase, Git, GitHub, GitLab, Bitbucket, Postman"/>
+</p>
  
 | Area | Technologies |
 | :-- | :-- |
