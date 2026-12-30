@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
+  <img src=".banner.svg" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
 </p>
  
 <p align="center">
@@ -10,7 +10,7 @@
  
 ## About
  
-Mobile developer based in Istanbul, building applications for **IoT, smart home, access control and warehouse management**.
+Mobile Application Developer based in Istanbul, building applications for **IoT, smart home, access control and warehouse management**.
  
 - Native (iOS / Android) and cross-platform development
 - Third-party IoT platform, dashcam and handheld device integrations
