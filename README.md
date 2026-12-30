@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".banner.svg" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
+  <img src="./assets/banner.svg" width="100%" alt="Burak Kodaloglu, Mobile Application Developer"/>
 </p>
  
 <p align="center">
